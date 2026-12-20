@@ -6,8 +6,10 @@ approve access in Google.
 
 ## Get started
 
-1. Run `jws google help`. You need a build of the JWS CLI that includes the
-   Google commands. This repository contains instructions, not the CLI binary.
+1. Use JWS CLI **1.0.0-a99dde42021c** or a newer release with Google support.
+   Run `jws google help` to check. If you need the CLI, use the official
+   [Linux installer](https://console.jws.network/cli/install.sh) or
+   [Windows installer](https://console.jws.network/cli/install.ps1).
 2. Ask your JWS operator to provision a Jooja Quick Auth (JQA) principal for
    your Google connection. Ask them to install it on your machine in
    `~/.config/jws/google.json` or inject `JQA_UUID` and `JQA_SECRET` through your
@@ -19,8 +21,8 @@ approve access in Google.
 
 The current implementation uses the existing JQA broker at
 [jooja-auth.leverton.dev](https://jooja-auth.leverton.dev/).
-If your installed CLI shows “Unknown command”, update it once a release with
-Google support is available.
+If your installed CLI shows “Unknown command”, update the CLI and run
+`jws google help` again.
 
 ## Try a command
 
