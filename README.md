@@ -1,8 +1,10 @@
 # Google with the JWS CLI
 
 Use this skill to help an agent find Google Drive files, read a spreadsheet range,
-or export a Google document as text. The agent starts the connection and you
-approve access in Google.
+or export a Google document as text. Any agent with a provisioned JQA Google
+connection can use the [Google connect page](https://google-auth.jws.network/)
+to start sign-in quickly. The agent creates a link for that connection, and
+you approve the requested access in Google.
 
 ## Get started
 
@@ -19,8 +21,9 @@ approve access in Google.
    Google permissions and approve only if you want to grant them. Run
    `jws google status` again after consent.
 
-The current implementation uses the existing JQA broker at
-[jooja-auth.leverton.dev](https://jooja-auth.leverton.dev/).
+The connection page opens at **google-auth.jws.network**. English, Russian
+and Brazilian Portuguese are selected from your browser settings. Use the
+globe to change language. The existing JQA broker handles the connection.
 If your installed CLI shows “Unknown command”, update the CLI and run
 `jws google help` again.
 
